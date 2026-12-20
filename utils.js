@@ -21,7 +21,6 @@ export function buildBaseConfig() {
         keyString += `-${toolchainHash}`;
         paths.push(
             path.join("staging_dir", "host*"),
-            path.join("staging_dir", "target*"),
             path.join("staging_dir", "tool*")
         );
     }
