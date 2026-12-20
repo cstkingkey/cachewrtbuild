@@ -4,9 +4,7 @@ import { buildBaseConfig } from "./utils.js";
 
 try {
     const cleanUpCache = core.getBooleanInput("clean");
-    if (cleanUpCache) {
-        core.debug("Cache clean requested, skipping save");
-    } else if (core.getBooleanInput("skip_saving")) {
+    if (core.getBooleanInput("skip_saving")) {
         core.debug("skip_saving is set, skipping save");
     } else if (core.getState("CACHE_STATE") === "hit") {
         core.debug("Cache was already restored, skipping save");
